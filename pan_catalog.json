@@ -1,19 +1,10 @@
 {
   "version": "1.0",
   "category": "cloud_pan",
-  "updated_at": 1795833164.3418458,
+  "updated_at": 1795914369.839593,
   "ttl_seconds": 43200,
-  "total_count": 1071,
+  "total_count": 1070,
   "items": [
-    {
-      "title": "盘龙斗罗",
-      "year": "2026",
-      "type_name": "中国动漫",
-      "remarks": "第392集",
-      "has_4k": true,
-      "is_pan": true,
-      "pan_url": "https://quark.sm.cn/s?q=盘龙斗罗+夸克网盘+4K"
-    },
     {
       "title": "奥本海默",
       "year": "2023",
